@@ -1,21 +1,39 @@
 <p align="center">
-  <img src="assets/banner-en.svg" alt="Magalí Aldana Suárez — Software development, data and quality" width="100%" />
-</p>
-<p align="center">
-  <a href="README.md"><img src="assets/es.svg" alt="Español" /></a>
-  <a href="README.en.md"><img src="assets/en.svg" alt="English" /></a>
-</p>
-<p align="center">
-  <a href="https://www.linkedin.com/in/magali-aldana-suarez/"><img src="assets/linkedin.svg" alt="LinkedIn" /></a>
-  <a href="https://www.credly.com/users/magali-aldana-suarez/badges/credly"><img src="assets/credly.svg" alt="Credly" /></a>
-  <a href="https://github.com/Nat-magui?tab=repositories"><img src="assets/repos.svg" alt="Repositories" /></a>
-  <a href="mailto:magali.aldana.suarez@gmail.com"><img src="assets/email.svg" alt="Email" /></a>
-  <a href="CV_Magali_Aldana_Suarez.pdf"><img src="assets/cv-en.svg" alt="Download CV in Spanish" /></a>
+  <img src="assets/banner-en.svg"
+       alt="Magalí Aldana Suárez — Software Development, Data & Quality"
+       width="100%" />
 </p>
 
-# Hi, I’m Magalí 👋
+<p align="center">
+  <a href="https://github.com/Nat-magui">
+    <img src="assets/es.svg" alt="Español" />
+  </a>
+  <a href="README.en.md">
+    <img src="assets/en.svg" alt="English" />
+  </a>
+</p>
 
-**Software developer · Technical integration analyst · Advanced Systems student**
+<p align="center">
+  <a href="https://www.linkedin.com/in/magali-aldana-suarez/">
+    <img src="assets/linkedin.svg" alt="LinkedIn" />
+  </a>
+  <a href="https://www.credly.com/users/magali-aldana-suarez/badges/credly">
+    <img src="assets/credly.svg" alt="Credly" />
+  </a>
+  <a href="https://github.com/Nat-magui?tab=repositories">
+    <img src="assets/repos.svg" alt="Repositories" />
+  </a>
+  <a href="mailto:magali.aldana.suarez@gmail.com">
+    <img src="assets/email.svg" alt="Email" />
+  </a>
+  <a href="https://github.com/Nat-magui/Nat-magui/raw/refs/heads/main/CV_Magali_Aldana_Suarez.pdf">
+    <img src="assets/cv-en.svg" alt="Download CV (Spanish)" />
+  </a>
+</p>
+
+# Hi, I'm Magalí 👋
+
+**Software Developer · Technical Integration Analyst · Systems Undergraduate Student**
 
 Open to technology roles | Argentina
 
